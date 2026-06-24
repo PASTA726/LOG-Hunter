@@ -1,3 +1,5 @@
+#IA helpme if you hate AI dont use it 
+
 # 🔍 LOG Hunter
 
 AI-powered local log analyzer for Linux systems using Ollama.
@@ -33,7 +35,7 @@ ollama serve
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/log-hunter.git
+git clone https://github.com/PASTA726/LOG-Hunter.git
 cd log-hunter
 cargo build --release
 sudo cp target/release/log-hunter /usr/local/bin/
@@ -150,7 +152,7 @@ LOG Hunter
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/log-hunter.git
+git clone https://github.com/PASTA726/LOG-Hunter.git
 cd log-hunter
 
 # Build debug version
