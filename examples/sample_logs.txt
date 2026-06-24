@@ -1,0 +1,30 @@
+# Sample log file for testing LOG Hunter
+
+2024-01-15 10:23:45 INFO Application started successfully
+2024-01-15 10:23:46 INFO Database connection established
+2024-01-15 10:24:01 WARN High memory usage detected: 85%
+2024-01-15 10:24:15 ERROR Failed to connect to cache server: Connection refused
+2024-01-15 10:24:16 INFO Retrying cache connection...
+2024-01-15 10:24:20 ERROR Cache connection failed after 3 retries
+2024-01-15 10:25:00 INFO Processing batch job #1234
+2024-01-15 10:25:30 WARN Disk space low on /var/log: 92% used
+2024-01-15 10:26:00 ERROR OutOfMemoryError: Java heap space
+    at com.example.service.DataProcessor.process(DataProcessor.java:145)
+    at com.example.service.BatchRunner.run(BatchRunner.java:67)
+2024-01-15 10:26:01 CRITICAL Application crash detected
+2024-01-15 10:26:02 INFO Attempting automatic restart...
+2024-01-15 10:26:10 INFO Application restarted successfully
+2024-01-15 10:27:00 INFO Health check passed
+2024-01-15 10:28:00 WARN Response time exceeded threshold: 2500ms
+2024-01-15 10:29:00 INFO Scheduled maintenance task started
+2024-01-15 10:30:00 ERROR SSL certificate validation failed for external API
+2024-01-15 10:30:01 WARN Falling back to HTTP (insecure)
+2024-01-15 10:31:00 INFO User authentication successful: admin@example.com
+2024-01-15 10:32:00 DEBUG Cache hit ratio: 78%
+2024-01-15 10:33:00 INFO New user registered: user123
+2024-01-15 10:34:00 ERROR Database query timeout after 30s
+2024-01-15 10:34:01 WARN Connection pool exhausted, waiting for available connection
+2024-01-15 10:35:00 FATAL System shutdown initiated due to critical error
+2024-01-15 10:35:01 INFO Graceful shutdown in progress...
+2024-01-15 10:35:05 INFO All connections closed
+2024-01-15 10:35:06 INFO Application stopped
